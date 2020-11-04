@@ -1,5 +1,5 @@
 
-def mergeSort(a): 
+def mergeSort(a)
      
     current_size = 1
      
@@ -35,8 +35,10 @@ def mergeSort(a):
         # multiple of 2 
         current_size = 2 * current_size 
  
+
 Merge Function 
-def merge(a, l, m, r): 
+
+def merge(a, l, m, r)
     n1 = m - l + 1
     n2 = r - m 
     L = [0] * n1 
