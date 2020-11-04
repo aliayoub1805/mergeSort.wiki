@@ -3,39 +3,27 @@ d e f mergeSort(a)
      
     current_size = 1
      
-    # Outer loop for traversing Each 
-    # sub array of current_size 
+   
     while current_size < len(a) - 1: 
          
         left = 0
-        # Inner loop for merge call 
-        # in a sub array 
-        # Each complete Iteration sorts 
-        # the iterating sub array 
+      
         while left < len(a)-1: 
-             
-            # mid index = left index of 
-            # sub array + current sub 
-            # array size - 1 
+          
             mid = min((left + current_size - 1),(len(a)-1))
              
-            # (False result,True result) 
-            # [Condition] Can use current_size 
-            # if 2 * current_size < len(a)-1 
-            # else len(a)-1 
+        
             right = ((2 * current_size + left - 1, 
                     len(a) - 1)[2 * current_size 
                         + left - 1 > len(a)-1]) 
                              
-            # Merge call for each sub array 
+          
             merge(a, left, mid, right) 
             left = left + current_size*2
              
-        # Increasing sub array size by 
-        # multiple of 2 
+        
         current_size = 2 * current_size 
- 
-
+ ______________________________________________________________
 Merge Function 
 
 d e f merge(a, l, m, r)
